@@ -16,34 +16,33 @@ const links = [
 
 export default function Page() {
   return (
-    <main className="flex min-h-svh items-center justify-center px-5 py-16">
-      <article className="w-full max-w-xl">
-        <div className="mb-10 h-1 w-12 rounded-full bg-primary" />
-        <p className="text-sm font-medium tracking-widest text-primary uppercase">Full-Stack Developer</p>
-        <h1 className="mt-3 font-serif text-5xl leading-tight text-balance text-foreground sm:text-6xl">Abhi Trivedi</h1>
-        <p className="mt-6 text-lg leading-relaxed text-pretty text-foreground">
+    <main className="flex min-h-svh items-center justify-center px-4 py-8">
+      <article className="w-full max-w-lg">
+        <div className="mb-5 h-1 w-10 rounded-full bg-primary" />
+        <p className="text-xs font-medium tracking-widest text-primary uppercase">Full-Stack Developer</p>
+        <h1 className="mt-2 font-serif text-4xl leading-tight text-balance text-foreground sm:text-5xl">Abhi Trivedi</h1>
+        <p className="mt-3 text-base leading-relaxed text-pretty text-foreground">
           Specializing in backend engineering, APIs, and AI-powered applications.
         </p>
-        <p className="mt-4 leading-relaxed text-pretty text-muted-foreground">
+        <p className="mt-2 text-sm leading-relaxed text-pretty text-muted-foreground">
           I have 3 years of overall IT experience and 2+ years of full-stack development experience. I enjoy building
           scalable applications, integrating third-party services, and solving real-world business problems. I&apos;m
           also exploring AI-powered workflows and automation to build smarter products.
         </p>
 
-        <h2 className="mt-12 text-sm font-medium tracking-widest text-muted-foreground uppercase">Get in touch</h2>
-        <ul className="mt-4 flex flex-col gap-3">
+        <ul className="mt-6 grid gap-2 sm:grid-cols-2">
           {links.map(({ label, value, href, Icon }) => (
             <li key={label}>
               <a
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center gap-4 rounded-xl border border-border px-5 py-4 transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:outline-none"
+                className="group flex items-center gap-3 rounded-lg border border-border px-3 py-2.5 transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:outline-none"
               >
-                <Icon className="size-5 shrink-0 text-primary group-hover:text-primary-foreground" />
+                <Icon className="size-4 shrink-0 text-primary group-hover:text-primary-foreground" />
                 <span className="flex min-w-0 flex-1 flex-col">
                   <span className="text-xs text-muted-foreground group-hover:text-primary-foreground/80">{label}</span>
-                  <span className="truncate font-medium">{value}</span>
+                  <span className="truncate text-sm font-medium">{value}</span>
                 </span>
                 <ArrowUpRight className="size-4 shrink-0 opacity-60 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
               </a>
@@ -51,16 +50,17 @@ export default function Page() {
           ))}
         </ul>
 
-        <a
-          href="/abhi-trivedi.vcf"
-          download="Abhi-Trivedi.vcf"
-          className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:outline-none"
-        >
-          <Download className="size-4" aria-hidden="true" />
-          Save contact (vCard)
-        </a>
-
-        <CardQr />
+        <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <a
+            href="/abhi-trivedi.vcf"
+            download="Abhi-Trivedi.vcf"
+            className="inline-flex items-center justify-center gap-2 self-start rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:outline-none"
+          >
+            <Download className="size-4" aria-hidden="true" />
+            Save contact (vCard)
+          </a>
+          <CardQr />
+        </div>
       </article>
     </main>
   )
