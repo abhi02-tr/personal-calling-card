@@ -1,4 +1,5 @@
 import { ArrowUpRight, Download, Globe } from 'lucide-react'
+import { CardQr } from '@/components/card-qr'
 
 function GithubMark({ className }: { className?: string }) {
   return (
@@ -58,6 +59,8 @@ export default function Page() {
           <Download className="size-4" aria-hidden="true" />
           Save contact (vCard)
         </a>
+
+        <CardQr />
       </article>
     </main>
   )
