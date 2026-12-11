@@ -1,4 +1,4 @@
-import { ArrowUpRight, Globe } from 'lucide-react'
+import { ArrowUpRight, Download, Globe } from 'lucide-react'
 
 function GithubMark({ className }: { className?: string }) {
   return (
@@ -49,6 +49,15 @@ export default function Page() {
             </li>
           ))}
         </ul>
+
+        <a
+          href="/abhi-trivedi.vcf"
+          download="Abhi-Trivedi.vcf"
+          className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:outline-none"
+        >
+          <Download className="size-4" aria-hidden="true" />
+          Save contact (vCard)
+        </a>
       </article>
     </main>
   )
